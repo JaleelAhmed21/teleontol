@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Secrets never live in git — they belong in Tilapia / your password manager
+.env
+.env.*
+*api-key*.md
+*token*.json
+*client_secret*.json
+
+# Local scratch
+scratch/
+*.local
