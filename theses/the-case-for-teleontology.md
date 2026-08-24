@@ -87,4 +87,4 @@ So here is what I have come back thirty years to tell you. Your agent does not n
 
 That was never a capability upgrade. Capability, you already had — you had it in embarrassing abundance. What you were missing was the head. Print the body; cast the soul. Your bots have hands and eyes and a hundred tools, and no idea what any of it is *for*.
 
-Give it a head.
+Give it a brain that thinks in ontology and teleology for your business.
