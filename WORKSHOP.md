@@ -51,7 +51,22 @@ git push -u origin <your-mark>/<brain-slug>
 Then open a **Pull Request** into `main`. Never push to `main` directly — it will be
 rejected. We (the Director) review against the standard and merge. That review *is* the assay.
 
-## 5 · Then the daily motion
+## 5 · Make your Brain speak (for the next session)
+
+A stocked Brain is inventory; now make it *teach*. Using Claude Code and the kernel:
+
+1. **Write the source doc.** From your spec + your stock, write one **detailed prose doc** —
+   *the case for your Brain*: the wound it heals, the four vectors it moves, why it's useful.
+   Model it on [`theses/the-case-for-teleontology.md`](theses/the-case-for-teleontology.md).
+   Save it under your Brain folder as `case.md`.
+2. **Put it in NotebookLM.** Create a notebook, add your `case.md` as the source.
+3. **Generate a video and an audio** from it (explainer format is fine for teaching).
+4. **Come to the next session with a 5-minute talk** on your Brain — what it is, who it's for,
+   and the single sharpest *Ought* in your stock.
+
+That is the loop you will run every day: emanate → make it speak → publish → sell.
+
+## 6 · Then the daily motion
 
 Your stock is inventory. From here it **publishes** — through Polypub, to all socials, every
 day, every half hour — and it **sells**, everywhere the attention is. *Go to attention, give
