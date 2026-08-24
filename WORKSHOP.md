@@ -38,13 +38,18 @@ exactly what "done" looks like, in shape and in voice.
 ## 4 · Assay, then ship
 
 Read a few of your Oughts out loud. Each one must survive its own contrarian — the counter
-is one question away and must be *in the skill*. Fix the ones that only inspire. Then:
+is one question away and must be *in the skill*. Fix the ones that only inspire. Then ship it
+**on your own branch** — `main` is read-only for everyone; we review and merge:
 
 ```
+git checkout -b <your-mark>/<brain-slug>
 git add brains/<your-mark>/
 git commit -m "Emanate <brain-slug>: 90 skills"
-git push
+git push -u origin <your-mark>/<brain-slug>
 ```
+
+Then open a **Pull Request** into `main`. Never push to `main` directly — it will be
+rejected. We (the Director) review against the standard and merge. That review *is* the assay.
 
 ## 5 · Then the daily motion
 

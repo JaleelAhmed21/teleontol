@@ -54,7 +54,15 @@ it on the process.
    **Can** reads the pattern, every **Ought** has *survived its contrarian*. A skill that
    inspires but can't be argued against isn't done. Cut or fix it.
 
-Then commit and push your Brain. One Brain, one commit, one folder.
+Then ship your Brain **on your own branch** and open a Pull Request into `main`. One Brain,
+one branch, one folder under `brains/<your-mark>/`. **`main` is read-only for everyone** —
+only the Director merges, and that merge is the assay. Never push to `main`; it's rejected.
+
+```
+git checkout -b <your-mark>/<brain-slug>
+git add brains/<your-mark>/ && git commit -m "Emanate <brain-slug>: 90 skills"
+git push -u origin <your-mark>/<brain-slug>   # then open a PR
+```
 
 ## After the stock: publish and sell (the daily motion)
 
